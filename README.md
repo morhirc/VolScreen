@@ -4,7 +4,13 @@ Windowsの音量変更を、画面上にシンプルなOSDで表示する軽量�
 
 インストール不要で、EXEを起動するだけで使用できます。
 デュアルディスプレイに対応し、ディスプレイごとに表示サイズや位置を個別設定できます。
+## スクリーンショット
 
+### 設定画面・プレビュー
+![VolScreen 設定画面](images/VolScreen_settings.png)
+
+### デュアルディスプレイ
+![VolScreen デュアルディスプレイ](images/VolScreen_dual-display.png)
 ## 主な機能
 
 - Windowsの音量変更をOSD表示
