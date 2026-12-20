@@ -52,7 +52,7 @@ Windowsの音量変更を、画面上にシンプルなOSDで表示する軽量�
 
 ## Version
 
-VolScreen 1.0
+VolScreen 1.1
 
 ## Author
 
